@@ -1,0 +1,33 @@
+# Dependencies and generated builds
+/node_modules/
+/.next/
+/.next-*/
+/out/
+/out-*/
+/dist/
+/coverage/
+*.tsbuildinfo
+
+# Local secrets, editor settings, and OS metadata
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.log
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+
+# Local recovery copies and superseded pre-Next preview
+/legacy/
+/eduos-landing-variant-*/
+/eduos-redesign-backup-*/
+/home-export-backup-*.html
+/assets/
+/index.html
+/app.js
+/style.css
+/server.mjs

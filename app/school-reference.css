@@ -1,0 +1,132 @@
+.school-landing{--school-night:#211b55;--school-royal:#302871;--school-lilac:#ececfa;--school-text:#24264c;--school-muted:#50567a;--school-line:#dddff0;color:var(--school-text);background:#fff}
+.school-landing .wrap{width:min(88%,1160px)}
+.school-landing .section{scroll-margin-top:24px}
+.school-landing .kicker{color:#43369d}
+.school-header{background:#2d2767!important;border:0!important;color:#fff}
+.school-mast{background:#1a1641;color:#e4e5ff;font-size:11px;font-weight:700;letter-spacing:.065em}
+.school-mast .wrap{display:flex;justify-content:space-between;align-items:center;min-height:32px;gap:10px}
+.school-mast a{color:#f7f6ff}
+.school-landing .school-header .bar{position:relative;min-height:63px;gap:15px}
+.school-landing .school-header nav{color:#efecff;gap:clamp(11px,2.1vw,32px);font-size:13px}
+.school-landing .school-header .brand{color:#fff;font-size:22px}
+.school-landing .school-header .brand span,.school-landing .school-header .brand svg{color:#c6d4ff;fill:#c6d4ff}
+.school-landing .school-header .btn{background:#fff;color:#2a2364;white-space:nowrap;font-size:13px}
+.school-landing .school-header .btn:hover{background:#e7eaff;color:#1e184c}
+.school-landing .school-header .plain{color:#fff}
+.school-landing .school-hero{background:radial-gradient(ellipse at 78% 29%,#464089 0%,transparent 57%),linear-gradient(122deg,#201946 4%,#2b245f 56%,#1d194d 100%);min-height:0;padding:38px 0 104px;position:relative;isolation:isolate;display:block;color:#fff}
+.school-landing .school-hero:before{content:"";position:absolute;inset:0;z-index:-1;background-image:repeating-linear-gradient(135deg,#fff0 0 27px,#a4a6f30d 27px 28px,#fff0 28px 54px);mask-image:linear-gradient(90deg,#0004,#000);pointer-events:none}
+.school-landing .school-hero:after{display:none}
+.school-hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);min-height:345px;align-items:center;gap:20px}
+.school-landing .school-hero .intro{width:100%;margin:0;padding:0;position:relative;z-index:1}
+.school-landing .school-hero .hero-label{margin:0 0 14px;color:#d1d5ff;font-size:11px;line-height:1.5;font-weight:800;letter-spacing:.16em}
+.school-landing .school-hero h1{max-width:18ch;color:#fff;text-wrap:balance;font-size:clamp(48px,5.2vw,79px);line-height:.98;letter-spacing:-.062em}
+.school-landing .school-hero .intro p:not(.hero-label){max-width:46ch;color:#eeecfc;margin:17px 0 20px;font-size:16px}
+.school-hero-actions{display:flex;align-items:center;gap:clamp(8px,1.6vw,24px);flex-wrap:wrap}
+.school-landing .school-hero .btn{background:#fff;color:#2b225e;border-radius:7px;padding:11px 15px;font-size:13px}
+.school-landing .school-hero .btn:hover{background:#e0e5ff}
+.school-landing .school-hero .hero-link{color:#e8e6ff;font-size:13px;margin:0}
+.school-hero-art{min-width:0;position:relative;align-self:center;display:grid;place-items:center}
+.school-masked-photo{display:block;width:100%;max-height:390px;overflow:visible;filter:drop-shadow(0 18px 27px #0a0b2e80);transform:scale(var(--hero-lens,1));transform-origin:center}
+.school-wave{position:absolute;bottom:-1px;left:0;width:100%;height:clamp(74px,9vw,123px);pointer-events:none}
+.school-feature-wrap{position:relative;z-index:2;margin-top:-77px!important}
+.school-feature-grid{width:min(100%,875px);margin-inline:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.school-feature{text-align:center;display:grid;align-content:start;justify-items:center;gap:4px;background:linear-gradient(180deg,#f4f2fd,#fff 90%);border:1px solid #dedcf4;border-radius:11px;box-shadow:0 7px 19px #2b235821;padding:12px 7px 11px;transition:transform .24s,border-color .24s}
+.school-feature:hover{transform:translateY(-3px);border-color:#9690cc;text-decoration:none}
+.school-feature b{font-size:15px;font-weight:850;color:#28234e}
+.school-feature small{font-size:11px;color:#50577a}
+.school-icon{width:39px;height:39px;display:grid;place-items:center;border-radius:11px;background:#e4e6ff;color:#3e37a5;margin-bottom:2px}
+.school-icon-1{background:#deecfc;color:#265d9d}.school-icon-2{background:#f5e6f8;color:#82378a}.school-icon-3{background:#e4f0eb;color:#276b57}
+.school-landing .school-about{display:grid;grid-template-columns:1.03fr .97fr;align-items:start;gap:clamp(24px,6vw,80px);padding-block:65px 60px}
+.school-profile{min-width:0}
+.school-profile-picker{display:flex;gap:1px;margin-bottom:11px}
+.school-profile-picker button{padding:8px 14px;min-height:38px;background:#edeef7;color:#353360;font-size:12px;font-weight:800}
+.school-profile-picker button:first-child{border-radius:8px 0 0 8px}
+.school-profile-picker button:last-child{border-radius:0 8px 8px 0}
+.school-profile-picker button[aria-pressed=true]{background:#342a79;color:#fff}
+.school-campus{display:block;aspect-ratio:2.04;width:100%;height:auto;object-fit:cover;object-position:50% 46%;border-radius:8px}
+.school-profile-copy h2,.school-notice h2{font-size:clamp(24px,3.6vw,39px);line-height:1.12;letter-spacing:-.047em;margin:13px 0 7px}
+.school-profile-copy p,.school-notice-row p{color:var(--school-muted);font-size:14px;line-height:1.43;margin:0}
+.school-notice .kicker{margin:0}
+.school-notice h2{margin:8px 0 13px}
+.school-notice-row{display:grid;grid-template-columns:39px minmax(0,1fr) 32px;gap:9px;align-items:center;border-bottom:1px solid var(--school-line);padding:8px 0}
+.school-notice-row h3{font-size:15px;margin:0 0 2px;letter-spacing:-.025em}
+.school-notice-row p{font-size:12px}
+.school-notice-row>span{display:grid;place-items:center;height:35px;border-radius:5px;background:#302870;color:#fff;font-size:12px;font-weight:800}
+.school-notice-row>a,.school-notice-row>button{display:grid;place-items:center;width:29px;height:29px;border-radius:50%;background:#eeedf9;color:#443880}
+.school-notice-row>a:hover,.school-notice-row>button:hover{background:#e0ddfa}
+.school-notice-row svg{width:15px;height:15px}
+.school-landing #people{background:#f8f8fd;border-block:1px solid #eeeef8}
+.school-landing #people .section{padding-block:56px}
+.school-landing #people .section>h2,.school-landing #people .section>.kicker{text-align:center}
+.school-landing #people .section>.kicker{justify-content:center}
+.school-landing #people .stories{gap:17px}
+.school-landing #people .stories article{border:1px solid #e0e2f1;border-radius:11px;background:#fff;padding:10px 10px 15px;box-shadow:0 7px 19px #1c16490b}
+.school-landing #people .stories article h3,.school-landing #people .stories article p{padding-inline:6px}
+.school-landing #people .stories article h3{color:#282657}
+.school-landing #people .stories article p{color:#525a7b}
+.school-landing .school-faq{padding-block:65px}
+.school-landing .school-faq-grid{display:grid;grid-template-columns:minmax(0,1.27fr) minmax(0,.73fr);gap:clamp(20px,6vw,75px);align-items:center}
+.school-faq-card{position:relative;padding:9px;border:1px solid #dedff2;border-radius:18px;background:#f2f1fd}
+.school-faq-card img{display:block;width:100%;aspect-ratio:1.48;object-fit:cover;border-radius:11px}
+.school-faq-card p{margin:8px 4px 3px;color:#584c90;font-size:12px;font-weight:800}
+.school-landing .school-cta{background:#28215b;color:#fff}
+.school-cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:15px;padding-block:36px}
+.school-cta h2{font-size:clamp(25px,3.5vw,42px);line-height:1.1;letter-spacing:-.045em;margin:0}
+.school-cta p{margin:6px 0 0;color:#dedcf9;font-size:14px}
+.school-cta .btn{background:#fff;color:#2b225e;font-size:13px;white-space:nowrap}
+.school-cta .btn:hover{background:#e1e1fa}
+.school-landing footer{background:#1a1642;color:#f0eeff}
+.school-landing footer .bar{min-height:61px;font-size:13px}
+@media(max-width:820px){.school-landing .school-header .bar{min-height:60px}.school-landing .school-header nav{gap:11px;font-size:12px}.school-landing .school-header .btn{font-size:11px}}
+@media(max-width:740px){.school-landing .school-header nav{background:#2d2767;color:#fff;z-index:3}.school-landing .school-header .brand{font-size:19px}.school-landing .school-mast{font-size:9px}.school-landing .school-hero{padding:34px 0 71px}.school-hero-grid{grid-template-columns:1fr;gap:3px;min-height:0}.school-line{display:none}.school-landing .school-hero h1{font-size:clamp(37px,10vw,59px);max-width:100%}.school-landing .school-hero .hero-label{font-size:9px;margin-bottom:11px}.school-landing .school-hero .intro p:not(.hero-label){margin:12px 0 13px;font-size:14px}.school-hero-art{max-width:430px;width:100%;justify-self:center}.school-masked-photo{width:92%;max-height:clamp(172px,47vw,285px)}.school-feature-wrap{margin-top:-50px!important}.school-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.school-feature{padding:7px 5px 6px;gap:2px}.school-feature b{font-size:13px}.school-feature small{font-size:10px}.school-icon{width:30px;height:30px}.school-icon svg{width:18px;height:18px}.school-landing .school-about,.school-landing .school-faq-grid{grid-template-columns:1fr}.school-landing .school-about{padding-block:37px;gap:26px}.school-landing .school-faq{padding-block:40px}.school-cta .wrap{flex-direction:column;align-items:flex-start;gap:12px;padding-block:28px}}
+@media(prefers-reduced-motion:reduce){.school-feature{transition:none}}
+
+@media(max-width:740px){.school-line{display:inline}}
+
+.school-landing .school-hero-art::before{content:"";position:absolute;inset:0;background:#dbe5ff url("/assets/redesign-hero.webp") 87% 45%/cover no-repeat;mask:url("/assets/school-hero-mask.svg") center/100% 100% no-repeat;transform:scale(var(--hero-lens,1));transform-origin:center;pointer-events:none}
+.school-landing .school-masked-photo>g[clip-path]{display:none}
+@media(max-width:740px){.school-landing .school-hero-art::before{inset-inline:4%}}
+/* EduOS white and blue palette, scoped to the landing page. */
+.school-landing{--school-night:#102c68;--school-royal:#1547c6;--school-lilac:#eaf2ff;--school-text:#10294d;--school-muted:#3c5675;--school-line:#d5e3f7}
+.school-landing .kicker{color:#1745b1}
+.school-landing .school-header{background:#fff!important;color:#10294d;border-bottom:1px solid #d8e5f8!important}
+.school-landing .school-mast{background:#102c68;color:#e6efff}
+.school-landing .school-mast a{color:#fff}
+.school-landing .school-header nav{color:#1a3c6a}
+.school-landing .school-header .brand,.school-landing .school-header .plain{color:#102c68}
+.school-landing .school-header .brand span,.school-landing .school-header .brand svg{color:#2153db;fill:#2153db}
+.school-landing .school-header .btn,.school-landing .school-hero .btn{background:#1849cd;color:#fff}
+.school-landing .school-header .btn:hover,.school-landing .school-hero .btn:hover{background:#113bab;color:#fff}
+.school-landing .school-hero{background:radial-gradient(ellipse at 76% 38%,#d9e9ff 0%,transparent 58%),linear-gradient(115deg,#f8fbff 0%,#eef5ff 52%,#e1edff 100%);color:#10294d}
+.school-landing .school-hero:before{background-image:repeating-linear-gradient(135deg,transparent 0 27px,#84aaf023 27px 28px,transparent 28px 54px)}
+.school-landing .school-hero h1{color:#102c68}
+.school-landing .school-hero .hero-label,.school-landing .school-hero .hero-link{color:#1746b7}
+.school-landing .school-hero .intro p:not(.hero-label){color:#355478}
+.school-landing .school-wave path:nth-child(1){fill:#9fbcf4;opacity:.58}
+.school-landing .school-wave path:nth-child(2){fill:#cedfff;opacity:.92}
+.school-landing .school-masked-photo{filter:drop-shadow(0 14px 22px #204c8f40)}
+.school-landing .school-masked-photo>circle{fill:#6a9af3}
+.school-landing .school-masked-photo>path{stroke:#668fe0}
+.school-landing .school-feature{background:linear-gradient(180deg,#f0f6ff,#fff 85%);border-color:#d5e3f7;box-shadow:0 7px 19px #1b4c861a}
+.school-landing .school-feature:hover{border-color:#79a4ef}
+.school-landing .school-feature b{color:#10294d}
+.school-landing .school-feature small{color:#385676}
+.school-landing .school-icon{background:#e2edff;color:#1d50bd}
+.school-landing .school-icon-1{background:#e0efff;color:#245d9e}
+.school-landing .school-icon-2{background:#dce8ff;color:#1d49b3}
+.school-landing .school-icon-3{background:#e9f4ff;color:#23568e}
+.school-landing .school-profile-picker button,.school-landing .school-notice-row>a,.school-landing .school-notice-row>button{background:#edf4ff;color:#193c72}
+.school-landing .school-profile-picker button[aria-pressed=true],.school-landing .school-notice-row>span{background:#1849cd;color:#fff}
+.school-landing .school-notice-row>a:hover,.school-landing .school-notice-row>button:hover{background:#dceaff}
+.school-landing #people{background:#f5f9ff;border-color:#e1ebfa}
+.school-landing #people .stories article{border-color:#dae7f9;box-shadow:0 7px 19px #1446840d}
+.school-landing #people .stories article h3{color:#10294d}
+.school-landing #people .stories article p{color:#385676}
+.school-landing .school-faq-card{background:#edf5ff;border-color:#d8e6f9}
+.school-landing .school-faq-card p{color:#294f89}
+.school-landing .school-cta{background:#123675}
+.school-landing .school-cta p{color:#dfebff}
+.school-landing .school-cta .btn{background:#fff;color:#1746b7}
+.school-landing .school-cta .btn:hover{background:#e9f2ff}
+.school-landing footer{background:#102c68;color:#edf5ff}
+@media(max-width:740px){.school-landing .school-header nav{background:#fff;color:#193b68;box-shadow:0 8px 20px #21468225}}

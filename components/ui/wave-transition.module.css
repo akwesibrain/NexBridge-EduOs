@@ -1,0 +1,9 @@
+.root{position:relative;display:grid;overflow:hidden;isolation:isolate}
+.layer{grid-area:1/1;min-width:0}
+.revealed{background:var(--wave-surface,#fff)}
+.wave,.edge,.overlay{position:absolute;pointer-events:none}
+.wave,.edge{z-index:10}
+.edge,.overlay{inset:0}
+.edge{border-radius:inherit}
+.overlay{z-index:20}
+.overlay>*{pointer-events:auto}

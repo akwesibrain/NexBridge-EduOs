@@ -1,0 +1,47 @@
+.story{--campus-progress:0;position:relative;min-height:178svh;background:#f0f5ff;color:#162c53;scroll-margin-top:76px}
+.sticky{position:sticky;top:58px;display:grid;grid-template-columns:minmax(255px,.75fr) minmax(0,1.25fr);gap:clamp(15px,5vw,85px);align-items:center;max-width:1280px;min-height:calc(100svh - 58px);margin:auto;padding:28px clamp(18px,5vw,72px);box-sizing:border-box}
+.copy{min-width:0}
+.eyebrow{line-height:1.4;font-size:10px;font-weight:800;letter-spacing:.15em;color:#2154bf;margin:0 0 12px}
+.copy h2{font-size:clamp(29px,3.9vw,53px);line-height:1.02;letter-spacing:-.055em;margin:0 0 12px;color:#122a54}
+.description{max-width:35ch;margin:0;color:#436083;font-size:14px}
+.scrollNote{font-size:11px;color:#42658f;margin:13px 0 6px}
+.scrollNote span{color:#2154c8;margin-left:4px}
+.chapters{list-style:none;margin:0;padding:0;border-left:2px solid #d4e1f6}
+.story .chapters li{display:block;gap:0;padding:4px 0 4px 10px;border-left:2px solid transparent;margin:0 0 0 -2px;font-weight:inherit}.story .chapters li::before{content:none}
+.chapters li[data-current=true]{border-left-color:#2154c8}
+.chapters button{display:flex;align-items:center;gap:7px;border:0;background:transparent;color:#486184;font:inherit;font-size:12px;font-weight:750;cursor:pointer;padding:5px 4px;text-align:left}
+.chapters button span{color:#2a56a9;font-size:10px}
+.chapters button[aria-current]{color:#153e9a}
+.chapters button:focus-visible,.cta:focus-visible{outline:2px solid #2154c8;outline-offset:3px}
+.chapterCopy{display:none;font-size:12px;padding:0 4px 3px;color:#426087}
+.chapters li[data-current=true] .chapterCopy{display:block}
+.chapterCopy strong{color:#193763}.chapterCopy p{margin:4px 0 0;max-width:36ch}
+.cta{display:inline-block;margin-top:13px;font-size:12px;font-weight:800;color:#174aa9;text-decoration:underline;text-underline-offset:3px}.cta span{margin-left:4px}
+.figure{margin:0;min-width:0;display:grid;justify-items:center;align-items:center;min-height:0;overflow:hidden;background:radial-gradient(ellipse at center,#fff 4%,#f9f8f6 55%,#e8effd 100%);border:1px solid #dae5f6;border-radius:16px;box-shadow:0 15px 45px #345e9a15}
+.art{width:100%;height:min(67svh,660px);display:block;overflow:hidden}
+.still{display:none;width:100%;height:auto}
+.figure figcaption{width:100%;display:flex;justify-content:space-between;gap:8px;padding:6px 12px;border-top:1px solid #dbe5f5;color:#48628a;font-size:9px;font-weight:800;letter-spacing:.10em;text-transform:uppercase;box-sizing:border-box}
+.figure figcaption::after{content:"";height:2px;position:absolute;bottom:0;left:0;width:100%;background:#2058cf;transform:scaleX(var(--campus-progress));transform-origin:left}
+.figure{position:relative}
+@media(max-width:720px){
+ .story{min-height:172svh}
+ .sticky{top:52px;min-height:calc(100svh - 52px);grid-template-columns:1fr;align-content:center;gap:10px;padding:12px 14px}
+ .copy{display:contents}
+ .eyebrow{grid-row:1;margin:0}
+ .copy h2{grid-row:2;margin:0;font-size:clamp(25px,7.5vw,41px)}
+ .desktopBreak{display:none}
+ .description,.scrollNote{display:none}
+ .figure{grid-row:3}
+ .art{height:min(43svh,420px)}
+ .chapters{grid-row:4}
+ .story .chapters li{padding-block:1px}
+ .chapterCopy{font-size:11px}
+ .cta{grid-row:5;margin:0}
+}
+@media(prefers-reduced-motion:reduce),(max-height:539px){
+ .story{min-height:0}.sticky{position:relative;top:auto;min-height:0;padding-block:30px;align-content:start}
+ .art,.scrollNote,.chapters button,.figure figcaption::after{display:none}
+ .still{display:block;max-height:520px;object-fit:contain}
+ .chapterCopy{display:block;padding-block:4px}
+ .chapters li[data-current=true]{border-left-color:transparent}
+}
